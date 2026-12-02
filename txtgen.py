@@ -11,4 +11,4 @@ def main():
     print(generate_text(args.count))
 
 if __name__ == "__main__":
-    main()
+    main()"# TODO: add help text" 
